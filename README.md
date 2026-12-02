@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fabindia is an Indian retail brand offering a wide range of handcrafted apparel, home furnishings, and accessories that blend traditional Indian crafts with contemporary designs. The company operates an e‑commerce platform (www.fabindia.com) and a network of physical stores, focusing on sustainable sourcing, organic certification, and supporting artisan communities across India. It provides customers with curated collections for women, men, kids, and home living, emphasizing natural fabrics and cultural heritage.
+Fabindia is an Indian retail brand offering a wide range of handcrafted apparel, home décor, and lifestyle products that blend traditional Indian craftsmanship with contemporary design. The company operates an extensive e‑commerce platform and physical stores, emphasizing sustainable sourcing, community artisans, and a curated collection of clothing, accessories, furniture, and food items. Fabindia’s mission is to promote Indian heritage while providing modern consumers with quality, ethically sourced products.
 
-**Areas:** Company · Retail · E‑commerce · Handicrafts · Sustainable
+**Areas:** Company
 
 ## Fabindia on APIs.io
 
@@ -87,30 +87,28 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.fabindia.com)
-- [Blog](https://blog.fabindia.com/)
-- [Privacy policy](https://www.fabindia.com/pages/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 6.2** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.0** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 42.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 2.4 |
-| Access clarity | 8.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
 
-**Agent readiness 7.4** — agent-aware
+**Agent readiness 4.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -134,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fabindia/](https://apis.io/providers/fabindia/).
 
